@@ -40,7 +40,7 @@ Please include:
   - bypassing SHA-256 verification for the face ONNX / landmark assets;
   - leaking local files, camera frames, Q&A logs, environment variables, or credentials through the app, logs, or saved artifacts;
   - unsafe model download handling in this repository's downloader (e.g., unexpected file paths, URL handling, unchecked redirects to non-HTTPS schemes);
-  - dependency-confusion or CI/CD issues in the project's GitHub Actions workflow.
+  - dependency-confusion, supply-chain, or unsafe download/integrity issues in the project's dependency and model-fetching code.
 
 ### Out of scope
 
