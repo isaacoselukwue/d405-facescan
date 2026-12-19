@@ -30,7 +30,7 @@ A Windows desktop app for the **Intel RealSense D405** that detects a face with 
 | Clip recording | **[Space]** starts/stops a clip (default max 30 s): upright RGB MP4 (AVI/MJPG fallback), 1 fps depth keyframes, 2 Hz measurement metrics, 12 evenly sampled keyframes for the VLM. |
 | Clip summary | On stop, the VLM summarizes up to 12 sampled frames using its video input; saved as `clip_*.summary.txt/.json`. |
 | Automatic asset resolution | Every missing asset is fetched automatically: landmark bundle, face ONNX, OpenVINO IR (converted locally), optional native/Nano checkpoints on demand, and — on first VLM use — the 1.8 GB Qwen3-VL model with a resumable download progress bar. `--no-vlm` opts out of the VLM. |
-| Legal/privacy defaults | Apache-2.0 `LICENSE`, `NOTICE`, `LEGAL.md`, `SECURITY.md`, `PRIVACY.md`; OpenVINO/HF telemetry opt-out set before imports; model weights, captures, logs and local prefs are git-ignored. |
+| Legal/privacy defaults | Apache-2.0 `LICENSE`, `NOTICE`, `LEGAL.md`, `SECURITY.md`, `PRIVACY.md`; OpenVINO/HF telemetry opt-out set before imports; model weights, captures, logs and local prefs are git-ignored. GitHub secret scanning, push protection, Dependabot alerts/security updates and private vulnerability reporting are enabled on the public repo. |
 
 ---
 
@@ -264,8 +264,7 @@ d405-facescan/
 ├─ models/                       # auto-downloaded assets (git-ignored except models/README.md)
 ├─ captures/                     # outputs (git-ignored except .gitkeep)
 ├─ .github/
-│  ├─ workflows/tests.yml        # lightweight CI unit tests
-│  └─ dependabot.yml             # weekly dependency update PRs
+│  └─ dependabot.yml             # monthly minor/patch dependency PRs (major bumps ignored)
 ├─ requirements.txt
 └─ README.md
 ```

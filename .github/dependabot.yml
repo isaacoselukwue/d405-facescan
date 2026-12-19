@@ -3,13 +3,13 @@ updates:
   - package-ecosystem: pip
     directory: "/"
     schedule:
-      interval: weekly
-    open-pull-requests-limit: 5
+      interval: monthly
+    open-pull-requests-limit: 2
     groups:
-      python-dependencies:
+      python-minor-and-patch:
         patterns: ["*"]
-  - package-ecosystem: github-actions
-    directory: "/"
-    schedule:
-      interval: weekly
-    open-pull-requests-limit: 3
+        update-types: ["minor", "patch"]
+    ignore:
+      # Major upgrades of ML/vision dependencies need hardware/runtime retesting first.
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
