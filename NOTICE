@@ -1,0 +1,91 @@
+D405 FaceScan
+Copyright 2026 Isaac Chukwuemeke Helge Oselukwue (GitHub: isaacoselukwue)
+
+This project's own code and documentation are licensed under the MIT + NO CLAUDE
+License (MITNC-1.0), SPDX-License-Identifier: LicenseRef-MITNC-1.0 (see LICENSE).
+MITNC-1.0 is a source-available, non-OSI license: it grants MIT-style permissions
+to everyone except Anthropic, PBC and other "Excluded Parties" defined in Section 2
+of LICENSE, and grants no license or rights of any kind to those parties.
+The license text is adapted from the MITNC-1.0 template by The Shop
+(https://github.com/the-shop/mitnc) with the copyright line replaced as instructed.
+The Work is provided on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+KIND, and is subject to the disclaimers, limitations of liability and acceptable-use
+notices in LEGAL.md. Earlier snapshots of this project's own code were published
+under Apache-2.0; those prior grants are not revoked. Third-party components and
+model weights are NOT relicensed by MITNC-1.0 and remain under their own licenses
+listed below.
+
+=====================================================================
+THIRD-PARTY SOFTWARE AND MODEL ATTRIBUTIONS
+=====================================================================
+
+This repository contains only source code, configuration, tests and documentation.
+It does NOT redistribute model weight files, datasets, camera recordings or user data.
+Missing model assets are downloaded at runtime from their original publishers or
+pinned mirrors; those downloads and any use of the models are governed by the
+licenses and terms of their respective publishers.
+
+1. RF-DETR (Real-time Detection Transformer)
+   Copyright (c) Roboflow, Inc. and contributors.
+   License: Apache License 2.0.
+   https://github.com/roboflow/rf-detr
+
+2. RF-DETR Medium face-detection fine-tune ("RFDETR-Face-Detection")
+   By Herojayjay (Hugging Face). License: Apache-2.0, as stated on the model card.
+   https://huggingface.co/Herojayjay/RFDETR-Face-Detection
+   Trained on the Kaggle "Face Detection Dataset" by fareselmenshawii; dataset terms apply.
+
+3. RF-DETR face ONNX export ("rf-detr-medium-face.onnx") and conversion scripts
+   By imbcmdth ("rfdetr-onnx"). License: Apache-2.0, as stated on the model card.
+   https://huggingface.co/imbcmdth/rfdetr-onnx
+
+4. RF-DETR Nano face fine-tune ("face-rfdetr-nano")
+   By LibreYOLO (Hugging Face). Weight license: MIT, as stated on the model card.
+   Trained on a WIDER FACE subset; WIDER FACE dataset terms apply.
+   https://huggingface.co/LibreYOLO/face-rfdetr-nano
+
+5. MediaPipe Face Landmarker (face_landmarker.task bundle)
+   Copyright Google LLC / Google AI Edge. License: Apache License 2.0.
+   https://developers.google.com/mediapipe/solutions/vision/face_landmarker
+   https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/latest/face_landmarker.task
+
+6. Qwen3-VL-2B-Instruct and OpenVINO INT4 conversion
+   Qwen3-VL-2B-Instruct Copyright Alibaba Cloud / Qwen team. License: Apache License 2.0.
+   OpenVINO INT4 conversion published by Intel/OpenVINO under "OpenVINO/Qwen3-VL-2B-Instruct-int4-ov".
+   https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct
+   https://huggingface.co/OpenVINO/Qwen3-VL-2B-Instruct-int4-ov
+
+7. OpenVINO, OpenVINO GenAI and OpenVINO Tokenizers
+   Copyright Intel Corporation. License: Apache License 2.0.
+
+8. Intel RealSense SDK 2.0 / librealsense / pyrealsense2
+   Copyright Intel Corporation / RealSense, Inc. and contributors. License: Apache License 2.0.
+
+9. OpenCV / opencv-contrib-python
+   License: Apache License 2.0 (OpenCV 4.5+; some bundled components have their own licenses).
+   https://opencv.org/license/
+
+10. NumPy and SciPy
+    Copyright NumPy Developers / SciPy Developers. License: BSD-3-Clause.
+
+11. PyTorch and torchvision (optional native backend / RF-DETR training/export)
+    Copyright Meta Platforms, Inc. and affiliates. License: BSD-3-Clause.
+
+12. ONNX Runtime (optional CPU backend)
+    Copyright Microsoft Corporation. License: MIT.
+
+13. Hugging Face Hub client library
+    Copyright Hugging Face, Inc. License: Apache License 2.0.
+
+14. Pillow
+    Copyright Jeffrey A. Clark and contributors. License: MIT-CMU (HPND).
+
+=====================================================================
+TRADEMARKS
+=====================================================================
+
+Intel, Intel RealSense, OpenVINO and the Intel logo are trademarks of Intel Corporation
+or its subsidiaries. NVIDIA is a trademark of NVIDIA Corporation. Hugging Face is a
+trademark of Hugging Face, Inc. All other trademarks are the property of their
+respective owners. This project is not affiliated with, sponsored by, or endorsed by
+Intel, RealSense, Roboflow, Google, Hugging Face, Alibaba/Qwen, or any other third party.

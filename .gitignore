@@ -1,0 +1,55 @@
+# ---------------------------------------------------------------------------
+# NEVER COMMIT: downloaded model weights, caches, or personal camera data.
+# The app downloads model assets automatically at runtime; the repo tracks only
+# this README in models/. See models/README.md, LEGAL.md, SECURITY.md, PRIVACY.md.
+# ---------------------------------------------------------------------------
+models/*
+!models/README.md
+captures/*
+!captures/.gitkeep
+
+# Logs, exports, recordings, datasets, depth files and other local outputs
+*.log
+exports/
+*.mp4
+*.avi
+*.mov
+*.npz
+*.part
+*.incomplete
+
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+.secrets/
+.netrc
+.npmrc
+.pypirc
+*.token
+
+# Local build/runtime state
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
