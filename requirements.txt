@@ -12,6 +12,6 @@ pillow>=11.0
 huggingface_hub>=0.34.0
 
 # Optional / used by --runtime onnx, native PyTorch backend, or rfdetr model export
-onnxruntime>=1.22.0
+onnxruntime>=1.32.0
 torch>=2.2.0
 torchvision>=0.17.0
